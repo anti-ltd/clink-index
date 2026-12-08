@@ -1,8 +1,8 @@
 # Clink status
 
 ```yaml
-version: "2.0"
-motd: "Clink 2.0 is out!"
-android_version: "2.0.1"
-android_motd: "93 new themes!"
+version: "2.1.4"
+motd: "Happy Clinkmas!"
+android_version: "2.1.4"
+android_motd: "Happy Clinkmas!"
 ```
